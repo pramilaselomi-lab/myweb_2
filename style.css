@@ -1,0 +1,92 @@
+/* ---------- Colors (mehema variables dala thiyaganna, passe ekama thanin maru karanna puluwan) ---------- */
+:root {
+  --deep: #0e3b43;      /* dark teal */
+  --sea: #1b8a8f;       /* sea blue */
+  --sun: #f2b134;       /* yellow accent */
+  --mist: #eef4f3;      /* light background */
+  --text: #1d2b2e;
+}
+
+/* ---------- Basic reset ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Georgia, "Times New Roman", serif; color: var(--text); line-height: 1.6; }
+a { text-decoration: none; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: fixed; top: 0; left: 0; width: 100%;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 6%;
+  background: rgba(14, 59, 67, 0.92);
+  z-index: 10;
+}
+.logo { color: var(--sun); font-size: 1.5rem; font-weight: bold; }
+.navbar nav a { color: white; margin-left: 24px; }
+.navbar nav a:hover { color: var(--sun); }
+
+/* ---------- Hero ---------- */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(14,59,67,.55), rgba(14,59,67,.55)),
+              url("https://picsum.photos/seed/srilanka/1600/900") center/cover;
+  display: flex; align-items: center;
+  padding: 0 6%;
+}
+.hero-text { max-width: 620px; color: white; }
+.hero h1 { font-size: 3.2rem; line-height: 1.15; margin-bottom: 16px; }
+.hero p { font-size: 1.2rem; margin-bottom: 28px; }
+
+/* ---------- Button ---------- */
+.btn {
+  display: inline-block;
+  background: var(--sun); color: var(--deep);
+  padding: 12px 28px; border: none; border-radius: 4px;
+  font-size: 1rem; font-weight: bold; cursor: pointer;
+}
+.btn:hover { background: #ffc85a; }
+
+/* ---------- Sections ---------- */
+.section { padding: 80px 6%; }
+.section h2 { font-size: 2.2rem; color: var(--deep); margin-bottom: 36px; }
+
+/* ---------- Cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+.card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+.card img { width: 100%; height: 200px; object-fit: cover; display: block; transition: transform .3s; }
+.card:hover img { transform: scale(1.05); }
+.card { overflow: hidden; }
+.card-body { padding: 18px; }
+.card-body h3 { color: var(--sea); margin-bottom: 6px; }
+
+/* ---------- Why us ---------- */
+.why { background: var(--mist); }
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+}
+.feature { border-left: 4px solid var(--sun); padding-left: 16px; }
+.feature h3 { color: var(--deep); margin-bottom: 4px; }
+
+/* ---------- Contact ---------- */
+.contact-box { max-width: 520px; display: flex; flex-direction: column; gap: 14px; }
+.contact-box input, .contact-box textarea {
+  padding: 12px; font-size: 1rem; font-family: inherit;
+  border: 1px solid #b7c8ca; border-radius: 4px;
+}
+.contact-box input:focus, .contact-box textarea:focus { outline: 2px solid var(--sea); }
+.contact-box .btn { align-self: flex-start; }
+
+/* ---------- Footer ---------- */
+footer { background: var(--deep); color: white; text-align: center; padding: 24px; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2.2rem; }
+  .navbar nav a { margin-left: 14px; font-size: .9rem; }
+}
